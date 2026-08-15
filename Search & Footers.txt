@@ -9,6 +9,8 @@ google.com##div.L3eUgb:nth-child(4) > div.o3j99:last-child
 google.com##div[aria-label="Search by image"]
 google.com##a.w5hRs:nth-of-type(1)
 google.com##a.w5hRs:nth-of-type(2)
+google.com##div.gb_Q.gb_6.gb_Vf
+google.com##div.gb_R.gb_8.gb_1f
 
 ! Google: Keyword Filters (Negative)
 google.*##h3:has-text(/Linux/i):nth-ancestor(4)
@@ -64,6 +66,9 @@ perplexity.ai##.pointer-events-auto.relative.flex.min-w-0.items-center.justify-e
 amazon.co.uk###gw-layout
 amazon.co.uk###gw-desktop-herotator
 amazon.co.uk###navFooter
+amazon.co.uk###gwm-Deck
+amazon.co.uk##div[data-component-type="s-search-result"]:has-text(/ipad/i)
+amazon.co.uk##div[data-component-type="s-search-result"]:has-text(/iPhone/i)
 
 ! Ebay
 ebay.com##div.x-footer
