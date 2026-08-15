@@ -60,10 +60,12 @@ perplexity.ai##.pointer-events-auto.relative.flex.min-w-0.items-center.justify-e
 
 ! --- SHOPPING & DEALS ---
 
-! Amazon & eBay
+! Amazon
 amazon.co.uk###gw-layout
 amazon.co.uk###gw-desktop-herotator
 amazon.co.uk###navFooter
+
+! Ebay
 ebay.com##div.x-footer
 ebay.co.uk##div.x-footer
 ebay.co.uk##.gh-nav-link
@@ -72,6 +74,8 @@ ebay.co.uk###mainContent > div.flex.flex-col.defaultGap.isRootLayout:nth-child(3
 ebay.com###mainContent > div.flex.flex-col.defaultGap.isRootLayout:nth-child(3) > div.flex.flex-col.defaultGap
 ebay.com##.gh-search-button__wrap
 ebay.co.uk##.gh-search-button__wrap
+ebay.co.uk,ebay.com##.s-card:has-text(/magic keyboard/i)
+ebay.co.uk,ebay.com##.s-card:has-text(/iPad/i)
 
 ! HotUKDeals: UI & Word Filters
 hotukdeals.com##.nav-search--navigation
