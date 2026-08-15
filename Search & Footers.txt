@@ -74,7 +74,7 @@ ebay.co.uk###mainContent > div.flex.flex-col.defaultGap.isRootLayout:nth-child(3
 ebay.com###mainContent > div.flex.flex-col.defaultGap.isRootLayout:nth-child(3) > div.flex.flex-col.defaultGap
 ebay.com##.gh-search-button__wrap
 ebay.co.uk##.gh-search-button__wrap
-ebay.co.uk,ebay.com##.s-card:has-text(/magic keyboard/i)
+ebay.co.uk,ebay.com##.s-card:has-text(/keyboard/i)
 ebay.co.uk,ebay.com##.s-card:has-text(/iPad/i)
 
 ! HotUKDeals: UI & Word Filters
