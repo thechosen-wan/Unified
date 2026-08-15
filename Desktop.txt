@@ -180,24 +180,33 @@ amazon.*##div.deals-react-app div[class^=DealContent]:has-text(Amazon Fire):upwa
 ! ========================================
 ! REDDIT
 ! ========================================
-reddit.com###popular-communities-list
+! Navigation / sidebar
 reddit.com###navbar-menu-button
-reddit.com##.legal-links
-reddit.com###login-button
-reddit.com###get-app
-reddit.com###signup-button
-reddit.com##aside.right-rail-popular-communities
-reddit.com##div.my-xs:nth-of-type(1) > shreddit-async-loader
-reddit.com###create-post
-reddit.com###reddit-logo
-reddit.com###reddit-trending-searches-partial-container
-reddit.com###main-content > shreddit-feed.nd\:visible:last-child
-reddit.com##shreddit-gallery-carousel.block.h-\[210px\]
-reddit.com###advertise-button
 reddit.com###left-sidebar-container
+reddit.com###popular-communities-list
+reddit.com##aside.right-rail-popular-communities
+reddit.com###reddit-logo
+
+! Login / signup / app prompts
+reddit.com###login-button
+reddit.com###signup-button
+reddit.com###get-app
+
+! Ads
+reddit.com###advertise-button
 reddit.com###shreddit-ad-post
-reddit.com###shreddit-feed > shreddit-ad-post
+reddit.com##shreddit-feed > shreddit-ad-post
+
+! Feed / content
+reddit.com###create-post
+reddit.com###reddit-trending-searches-partial-container
+reddit.com##main-content > shreddit-feed.nd\:visible:last-child
+reddit.com##shreddit-gallery-carousel.block.h-\[210px\]
+reddit.com##div.my-xs:nth-of-type(1) > shreddit-async-loader
 reddit.com##span.text-neutral-content-weak.flex.gap-\[var\(--rem4\)\]
+
+! Legal
+reddit.com##.legal-links
 
 ! ========================================
 ! MSN
