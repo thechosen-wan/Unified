@@ -67,7 +67,7 @@ amazon.co.uk###gw-layout
 amazon.co.uk###gw-desktop-herotator
 amazon.co.uk###navFooter
 amazon.co.uk###gwm-Deck
-amazon.co.uk##div[data-component-type="s-search-result"]:has-text(/ipad/i)
+amazon.co.uk##div[data-component-type="s-search-result"]:has-text(/iPad/i)
 amazon.co.uk##div[data-component-type="s-search-result"]:has-text(/iPhone/i)
 
 ! Ebay
