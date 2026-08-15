@@ -69,6 +69,7 @@ amazon.co.uk###navFooter
 amazon.co.uk###gwm-Deck
 amazon.co.uk##div[data-component-type="s-search-result"]:has-text(/iPad/i)
 amazon.co.uk##div[data-component-type="s-search-result"]:has-text(/iPhone/i)
+amazon.co.uk##div[data-component-type="s-search-result"]:has-text(/MacBook/i)
 
 ! Ebay
 ebay.com##div.x-footer
