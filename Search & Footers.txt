@@ -82,6 +82,7 @@ ebay.com##.gh-search-button__wrap
 ebay.co.uk##.gh-search-button__wrap
 ebay.co.uk,ebay.com##.s-card:has-text(/keyboard/i)
 ebay.co.uk,ebay.com##.s-card:has-text(/iPad/i)
+ebay.co.uk,ebay.com##.s-card:has-text(/iPhone/i)
 
 ! HotUKDeals: UI & Word Filters
 hotukdeals.com##.nav-search--navigation
