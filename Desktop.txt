@@ -324,6 +324,10 @@ vivaldi.com##body.home #betterweb
 vivaldi.com###topdl
 vivaldi.com###after-article
 
+!9to5Mac
+9to5mac.com##comments
+9to5mac.com##div#infinite-view-2
+
 !11 Forum
 elevenforum.com##.p-body-sidebar
 elevenforum.com##div.block.sim1
