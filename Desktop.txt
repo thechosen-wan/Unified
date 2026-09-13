@@ -183,6 +183,7 @@ amazon.*##div.deals-react-app div[class^=DealContent]:has-text(Amazon Fire):upwa
 ! Navigation / sidebar
 reddit.com###navbar-menu-button
 reddit.com###left-sidebar-container
+reddit.com##pdp-right-rail
 reddit.com###popular-communities-list
 reddit.com##aside.right-rail-popular-communities
 reddit.com###reddit-logo
