@@ -187,6 +187,7 @@ reddit.com##pdp-right-rail
 reddit.com###popular-communities-list
 reddit.com##aside.right-rail-popular-communities
 reddit.com###reddit-logo
+reddit.com##aside.border-solid.border-neutral-border-weak:has-text(Related posts)
 
 ! Login / signup / app prompts
 reddit.com###login-button
