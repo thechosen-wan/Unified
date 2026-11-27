@@ -94,7 +94,7 @@ hotukdeals.com##article:has-text(/Xbox|PS+|Lebara|Mozillion|Hyperoptic/i)
 hotukdeals.com##article:has-text(/\[PC\]|\[PC Game\]/i)
 hotukdeals.com##article:has-text(/Kindle|Laptop|Tablet|Android/i)
 hotukdeals.com##article:has-text(/Fire TV|Google TV|Smart TV/i)
-hotukdeals.com##article:has-text(/Nothing CMF/i)
+hotukdeals.com##article:has-text(/Nothing CMF|iPhone|iPad|MacBook|Apple Watch/i)
 hotukdeals.com##article:has-text(/Google Play|MySky|Vodafone|Three/i)
 
 ! --- SOCIAL & MEDIA ---
