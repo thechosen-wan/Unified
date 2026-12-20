@@ -13,7 +13,7 @@ google.com##div.gb_Q.gb_6.gb_Vf
 google.com##div.gb_R.gb_8.gb_1f
 
 ! Google: Keyword Filters (Negative)
-google.*##.MjjYud:has-text(/\b(Linux|Cornette|Kagi|MacBook|iPad\s?Pro)\b/i
+google.*###rso h3:has-text(/\b(Linux|Cornette(?:'s)?|Kagi|MacBooks?|iPad\s?Pros?)\b/i):upward(div[data-hveid])
 
 ! Google: Domains to Hide (News, Tech, Anime, Games)
 google.*##a[href*="dailymail.co.uk"]:nth-ancestor(2)
