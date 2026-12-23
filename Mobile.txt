@@ -14,6 +14,7 @@ m.youtube.com###app > ytm-pivot-bar-renderer:nth-child(2) > ytm-pivot-bar-item-r
 m.youtube.com##ytm-standalone-collection-badge-renderer
 m.youtube.com##.slim-video-information-show-more
 m.youtube.com##[tab-identifier="FEwhat_to_watch"] :is(ytm-rich-section-renderer, ytm-rich-item-renderer):has(ytm-backstage-post-thread-renderer)
+m.youtube.com##div.ytFlexibleActionsViewModelAction:nth-of-type(2)
 
 ! --- ADS & CAROUSELS ---
 m.youtube.com###app ytm-rich-section-renderer:has(ytm-promoted-sparkles-web-renderer)
